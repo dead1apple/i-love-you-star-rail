@@ -66,6 +66,6 @@
 
 ## 界面预览
 
-![NGSZ 黑色主题控制面板](screenshots/night.png)
+![NGSZ 剧情页与游戏内配置状态](screenshots/gameplay.png)
 
-![NGSZ 宝箱绘制预览](screenshots/chests.png)
+![NGSZ 宝箱绘制、射线与已开启宝箱](screenshots/chests-gameplay.png)
