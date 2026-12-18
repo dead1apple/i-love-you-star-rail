@@ -64,3 +64,5 @@
 ![NGSZ 剧情页与游戏内配置状态](screenshots/gameplay.png)
 
 ![NGSZ 宝箱绘制、射线与已开启宝箱](screenshots/chests-gameplay.png)
+
+![NGSZ 货币战争](p3.png)
